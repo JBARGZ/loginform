@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #192438;
+}
+
+.container {
+  width: 350px;
+  margin: 130px auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px !important;
+  color: #192438 !important;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.login-btn {
+  width: 100%;
+  height: 40px;
+  color: #192438;
+  background-color: #ffffff;
+  border-color: #192438;
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.login-btn:hover {
+  color: #192438 !important;
+  background-color: #e5e5e5 !important;
+  border-color: #192438 !important;
+}
+
+.ant-form-item-label > label {
+  color: #192438 !important;
+}
+
+.ant-checkbox-wrapper {
+  color: #192438 !important;
+}
+
+.ant-checkbox .ant-checkbox-inner {
+  border-color: #192438;
+}
+
+.ant-input,
+.ant-input-password input {
+  color: #192438;
+}
+
+.ant-input::placeholder,
+.ant-input-password input::placeholder {
+  color: #999999;
+}
